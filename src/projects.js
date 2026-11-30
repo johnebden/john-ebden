@@ -325,6 +325,8 @@ export const projects = [
     image: `${baseUrl}work/mercedes-frame.jpg`,
     alt: 'A laughing couple beside a red Mercedes',
     vimeoId: '54046367',
+    // Shown under the video (wording from John).
+    note: 'This work is included in the collection of the Department of Film and Video, Museum of Modern Art, New York.',
     stills: [],
   },
   {

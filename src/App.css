@@ -256,6 +256,13 @@
   border: 0;
 }
 
+/* A line of context under the video, in the same small grey type as the director credit. */
+.project-note {
+  margin: 14px 0 0;
+  color: #74716d;
+  font-size: 0.72rem;
+}
+
 .project-stills {
   display: flex;
   flex-direction: column;

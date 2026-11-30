@@ -245,6 +245,8 @@ function ProjectPage({ project }) {
         </a>
       </div>
 
+      {project.note && <p className="project-note">{project.note}</p>}
+
       {rows.length > 0 && (
         <div className="project-stills">
           {rows.map((row, rowIndex) => {
